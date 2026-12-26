@@ -1,29 +1,43 @@
-# Agile-StoryBoard
-Agile Storyboard for Project Development
-
 # Agile Storyboard Repository
 
 ## Project Overview
-This repository contains the Agile Storyboard for our software development project. It tracks user stories, planning, design, testing, priorities, and development progress across all project modules.
+This repository is created to organise and manage the software development process using Agile methodology. It maintains project modules, user stories, planning, design, testing, priorities, and development progress through GitHub.
 
-## Agile Methodology
-We follow an iterative Agile development approach using GitHub Issues and GitHub Projects.
+## Objectives
+- Organise the project into functional modules.
+- Document user stories for each module.
+- Define plans, designs, and test scenarios.
+- Assign priorities and responsibilities.
+- Track development progress using GitHub Projects.
+- Improve team collaboration and task management.
 
 ## Project Structure
-- 8 Project Modules
-- User Stories under each module
-- Planning for each user story
-- Design specifications
-- Testing requirements
-- Priority classification
+The project is divided into eight functional modules:
+
+1. User Management
+2. Account Management
+3. Core System Operations
+4. Transaction Management
+5. Service Management
+6. Security and Notifications
+7. Administrative Management
+8. Reports and Analytics
+
+## User Story Format
+Each user story contains four components:
+
+- **User Story:** Requirement from the user's perspective.
+- **Plan:** Activities required for implementation.
+- **Design:** Interface and workflow specifications.
+- **Test:** Scenarios to validate functionality.
 
 ## Priority Levels
-- High
-- Medium
-- Low
+- **High:** Essential functionalities.
+- **Medium:** Important supporting functionalities.
+- **Low:** Additional enhancements.
 
-## Workflow
+## Agile Workflow
 Todo → In Progress → Review → Done
 
-## Purpose
-To organise project activities, assign responsibilities, track progress, and maintain transparency among team members.
+## Expected Outcome
+A structured and collaborative development environment that enables effective requirement management, planning, design, testing, and progress tracking throughout the project lifecycle.
